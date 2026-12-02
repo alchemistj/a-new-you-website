@@ -2,10 +2,10 @@ import type { PageCopy } from '../../types/page';
 
 export const page: PageCopy = {
   slug: 'botox',
-  route: '/botox/',
+  route: '/botox-in-springfield-mo/',
   template: 'service',
   publish: true,
-  oldUrls: ['/botox-in-springfield-mo/'],
+  oldUrls: ['/botox/'],
   seo: {
     title: "Botox in Springfield, MO | A New You Women's Clinic",
     description:

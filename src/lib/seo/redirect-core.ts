@@ -12,9 +12,9 @@ export interface Redirect {
 
 /** Page redirects from the brief's "Pages and URLs" table. Must equal what the page files produce. */
 export const FALLBACK_PAGE_REDIRECTS: Redirect[] = [
-  { from: '/weight-loss-in-springfield/', to: '/weight-loss/' },
-  { from: '/semaglutide-in-springfield-mo/', to: '/semaglutide/' },
-  { from: '/botox-in-springfield-mo/', to: '/botox/' },
+  { from: '/weight-loss/', to: '/weight-loss-in-springfield/' },
+  { from: '/semaglutide/', to: '/semaglutide-in-springfield-mo/' },
+  { from: '/botox/', to: '/botox-in-springfield-mo/' },
   { from: '/cryolypolysis/', to: '/cryolipolysis/' },
   { from: '/thyroid-optimization/', to: '/menopause/' },
   { from: '/pcos-management/', to: '/menopause/' },

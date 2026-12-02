@@ -211,7 +211,7 @@ They need to know what matters.\
 They need to know when something needs to be adjusted.\
 They need someone looking at the whole picture.
 
-A good weight loss plan is not just, “[Here is medication, good luck.”](/weight-loss/)
+A good weight loss plan is not just, “[Here is medication, good luck.”](/weight-loss-in-springfield/)
 
 It should look at nutrition, movement, muscle, fat loss, labs, [hormones](/the-benefits-of-bioidentical-hormone-replacement-therapy/), blood sugar, gut health, inflammation, sleep, stress, and how the person is actually doing in real life.
 

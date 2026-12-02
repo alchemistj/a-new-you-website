@@ -19,7 +19,7 @@ describe('nav.ts', () => {
   }
 
   it('header has the four priority quick links', () => {
-    expect(nav.quickLinks.map((l) => l.href)).toEqual(['/vaginal-rejuvenation/', '/menopause/', '/weight-loss/', '/mens-health/']);
+    expect(nav.quickLinks.map((l) => l.href)).toEqual(['/vaginal-rejuvenation/', '/menopause/', '/weight-loss-in-springfield/', '/mens-health/']);
   });
 
   it('footer company list includes professional skincare and nutraMetrix', () => {

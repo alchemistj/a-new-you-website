@@ -37,8 +37,8 @@ describe('redirect map', () => {
   it('covers every page in the brief table', () => {
     expect(byFrom.get('/thyroid-optimization/')).toBe('/menopause/');
     expect(byFrom.get('/pcos-management/')).toBe('/menopause/');
-    expect(byFrom.get('/weight-loss-in-springfield/')).toBe('/weight-loss/');
-    expect(byFrom.get('/botox-in-springfield-mo/')).toBe('/botox/');
+    expect(byFrom.get('/weight-loss/')).toBe('/weight-loss-in-springfield/');
+    expect(byFrom.get('/botox/')).toBe('/botox-in-springfield-mo/');
     expect(byFrom.get('/female-sexual-disfunction-disorder/')).toBe('/female-sexual-dysfunction-disorder/');
     expect(byFrom.get('/cryolypolysis/')).toBe('/cryolipolysis/');
     // pages that keep their live URL need no redirect

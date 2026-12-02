@@ -3,10 +3,10 @@ import { poundsLost } from '../site';
 
 export const page: PageCopy = {
   slug: 'weight-loss',
-  route: '/weight-loss/',
+  route: '/weight-loss-in-springfield/',
   template: 'service',
   publish: true,
-  oldUrls: ['/weight-loss-in-springfield/'],
+  oldUrls: ['/weight-loss/'],
   seo: {
     title: "Weight Loss in Springfield, MO | A New You Women's Clinic",
     description:

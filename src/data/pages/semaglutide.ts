@@ -2,10 +2,10 @@ import type { PageCopy } from '../../types/page';
 
 export const page: PageCopy = {
   slug: 'semaglutide',
-  route: '/semaglutide/',
+  route: '/semaglutide-in-springfield-mo/',
   template: 'service',
   publish: true,
-  oldUrls: ['/semaglutide-in-springfield-mo/'],
+  oldUrls: ['/semaglutide/'],
   seo: {
     title: "Semaglutide in Springfield, MO | A New You Women's Clinic",
     description:

@@ -11,7 +11,7 @@ export interface NavLink {
 export const quickLinks: NavLink[] = [
   { label: 'Vaginal Wellness', href: '/vaginal-rejuvenation/' },
   { label: 'Menopause', href: '/menopause/' },
-  { label: 'Weight Loss', href: '/weight-loss/' },
+  { label: 'Weight Loss', href: '/weight-loss-in-springfield/' },
   { label: "Men's Health", href: '/mens-health/' },
 ];
 

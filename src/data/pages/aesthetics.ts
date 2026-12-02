@@ -37,7 +37,7 @@ export const page: PageCopy = {
         {
           title: 'Botulinum toxin injections (Botox)',
           text: "is safe and effective for reduction of frown lines, crow's feet, and horizontal forehead lines.",
-          href: '/botox/',
+          href: '/botox-in-springfield-mo/',
         },
         {
           title: 'Injectable dermal fillers',

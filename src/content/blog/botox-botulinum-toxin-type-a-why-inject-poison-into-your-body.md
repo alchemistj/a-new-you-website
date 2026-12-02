@@ -10,7 +10,7 @@ heroImage:
   alt: ""
 categories: []
 tags: []
-relatedService: "/botox/"
+relatedService: "/botox-in-springfield-mo/"
 addedLinks: []
 ---
 

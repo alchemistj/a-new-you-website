@@ -81,7 +81,7 @@ Probiotic supplements can provide targeted support to improve gut health. Consul
 
 ## A Holistic Approach to Weight Loss
 
-Weight loss isn’t just about eating less and moving more. It’s about understanding the intricate systems in your body that influence how you gain, lose, and maintain weight. The gut microbiota is a central player in this process, and optimizing its health can make your [weight loss journey](/weight-loss/) more effective and sustainable.
+Weight loss isn’t just about eating less and moving more. It’s about understanding the intricate systems in your body that influence how you gain, lose, and maintain weight. The gut microbiota is a central player in this process, and optimizing its health can make your [weight loss journey](/weight-loss-in-springfield/) more effective and sustainable.
 
 By prioritizing gut health, you’re not only supporting your weight management goals but also improving digestion, reducing inflammation, and enhancing overall well-being. Remember, small, consistent changes—like adding more fiber-rich and fermented foods to your diet—can lead to lasting improvements in both gut health and weight.
 
