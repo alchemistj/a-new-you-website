@@ -3,10 +3,10 @@ import type { PageCopy } from '../../../src/types/page';
 
 export const page: PageCopy = {
   slug: 'weight-loss',
-  route: '/weight-loss/',
+  route: '/weight-loss-in-springfield/',
   template: 'service',
   publish: true,
-  oldUrls: ['/weight-loss-in-springfield/'],
+  oldUrls: ['/weight-loss/'],
   seo: { title: 'Fixture Weight Loss | A New You Women\'s Clinic', description: 'Fixture service page used only by foundation tests.' },
   hero: {
     h1: 'Fixture Service Heading',

@@ -314,9 +314,9 @@ describe('journey events', () => {
     }, storage)).toBe('organic');
     expect(JSON.parse(storage.getItem(SESSION_CHANNEL_KEY) ?? '')).toEqual({ sid: SESSION, channel: 'organic' });
 
-    const { win, calls, pending } = installWindow('https://anewyouwoman.com/weight-loss/', 'https://www.google.com/');
+    const { win, calls, pending } = installWindow('https://anewyouwoman.com/weight-loss-in-springfield/', 'https://www.google.com/');
     setIdentityCookies(win);
-    captureAttributionOnEntry('/weight-loss/', '');
+    captureAttributionOnEntry('/weight-loss-in-springfield/', '');
     await collectPageView();
     resetJourneyTrackingForTests();
     win.location.pathname = '/contact/';

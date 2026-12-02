@@ -4,8 +4,8 @@ import { canonicalRoutes, redirects } from '../../src/data/redirects';
 import { getAllRoutes } from '../../src/lib/routes';
 
 describe('flat URLs (no city segment)', () => {
-  it('no page route contains /springfield/', () => {
-    for (const p of allPages) expect(p.route, p.slug).not.toContain('springfield');
+  it('no page route has a /springfield/ folder', () => {
+    for (const p of allPages) expect(p.route, p.slug).not.toContain('/springfield/');
   });
 
   it('no registry route, canonical route or redirect target contains /springfield/', async () => {
@@ -18,9 +18,11 @@ describe('flat URLs (no city segment)', () => {
     for (const p of allPages) expect(p.oldUrls, p.slug).not.toContain(p.route);
   });
 
-  it('keeps the live URL unless it had the city or a typo', () => {
+  it('keeps the live URL, city words included, unless it had a typo (Josh, Dec 2)', () => {
     const route = (slug: string) => allPages.find((p) => p.slug === slug)?.route;
-    expect(route('weight-loss')).toBe('/weight-loss/');
+    expect(route('weight-loss')).toBe('/weight-loss-in-springfield/');
+    expect(route('botox')).toBe('/botox-in-springfield-mo/');
+    expect(route('semaglutide')).toBe('/semaglutide-in-springfield-mo/');
     expect(route('vaginal-wellness')).toBe('/vaginal-rejuvenation/');
     expect(route('memberships')).toBe('/subscription-plans/');
     expect(route('cryolipolysis')).toBe('/cryolipolysis/');

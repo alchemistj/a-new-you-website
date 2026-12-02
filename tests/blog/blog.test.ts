@@ -82,7 +82,7 @@ describe('blog content', () => {
   });
 
   it('links internally only to routes that exist', () => {
-    const service = /^(\/|\/(weight-loss|semaglutide|botox|aesthetics|cryolipolysis|menopause|perimenopause|vaginal-rejuvenation|female-sexual-dysfunction-disorder|mens-health|contact|faq|biote|subscription-plans|financing|about|customer-reviews|blog)\/(#.*)?)$/;
+    const service = /^(\/|\/(weight-loss-in-springfield|semaglutide-in-springfield-mo|botox-in-springfield-mo|aesthetics|cryolipolysis|menopause|perimenopause|vaginal-rejuvenation|female-sexual-dysfunction-disorder|mens-health|contact|faq|biote|subscription-plans|financing|about|customer-reviews|blog)\/(#.*)?)$/;
     for (const p of posts) {
       for (const m of p.body.matchAll(/(?<!!)\[[^\]]*\]\((\/[^)]*)\)/g)) {
         const href = m[1];

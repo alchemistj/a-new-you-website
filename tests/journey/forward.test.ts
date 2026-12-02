@@ -20,7 +20,7 @@ const productionEvent = {
   occurredAt: '2026-11-03T12:00:00.000Z',
   visitorId: 'visitor-11111111-1111-4111-8111-111111111111',
   sessionId: 'session-11111111-1111-4111-8111-111111111111',
-  landingPath: '/weight-loss/',
+  landingPath: '/weight-loss-in-springfield/',
   currentPath: '/contact/',
   referrer: 'https://www.google.com/search',
   utmSource: 'google',

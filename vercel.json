@@ -44,13 +44,13 @@
       "statusCode": 301
     },
     {
-      "source": "/botox-in-springfield-mo/",
-      "destination": "/botox/",
+      "source": "/botox/",
+      "destination": "/botox-in-springfield-mo/",
       "statusCode": 301
     },
     {
-      "source": "/botox-in-springfield-mo",
-      "destination": "/botox/",
+      "source": "/botox",
+      "destination": "/botox-in-springfield-mo/",
       "statusCode": 301
     },
     {
@@ -94,23 +94,23 @@
       "statusCode": 301
     },
     {
-      "source": "/semaglutide-in-springfield-mo/",
-      "destination": "/semaglutide/",
+      "source": "/semaglutide/",
+      "destination": "/semaglutide-in-springfield-mo/",
       "statusCode": 301
     },
     {
-      "source": "/semaglutide-in-springfield-mo",
-      "destination": "/semaglutide/",
+      "source": "/semaglutide",
+      "destination": "/semaglutide-in-springfield-mo/",
       "statusCode": 301
     },
     {
-      "source": "/weight-loss-in-springfield/",
-      "destination": "/weight-loss/",
+      "source": "/weight-loss/",
+      "destination": "/weight-loss-in-springfield/",
       "statusCode": 301
     },
     {
-      "source": "/weight-loss-in-springfield",
-      "destination": "/weight-loss/",
+      "source": "/weight-loss",
+      "destination": "/weight-loss-in-springfield/",
       "statusCode": 301
     },
     {
@@ -829,8 +829,8 @@
       "statusCode": 301
     },
     {
-      "source": "/botox",
-      "destination": "/botox/",
+      "source": "/botox-in-springfield-mo",
+      "destination": "/botox-in-springfield-mo/",
       "statusCode": 301
     },
     {
@@ -889,8 +889,8 @@
       "statusCode": 301
     },
     {
-      "source": "/semaglutide",
-      "destination": "/semaglutide/",
+      "source": "/semaglutide-in-springfield-mo",
+      "destination": "/semaglutide-in-springfield-mo/",
       "statusCode": 301
     },
     {
@@ -909,8 +909,8 @@
       "statusCode": 301
     },
     {
-      "source": "/weight-loss",
-      "destination": "/weight-loss/",
+      "source": "/weight-loss-in-springfield",
+      "destination": "/weight-loss-in-springfield/",
       "statusCode": 301
     }
   ]

@@ -6,7 +6,7 @@ author: "Lucinda \"Cindy\" Sparks"
 oldUrl: "/what-is-estrogen-your-guide-from-head-to-hoo-ha/"
 heroImage:
   src: "blog/what-is-estrogen-your-guide-from-head-to-hoo-ha/cindy-in-consult-with-peggy-scaled.jpg"
-  alt: ""
+  alt: "Lucinda \"Cindy\" Sparks, founder of A New You Women's Clinic, in consultation with a patient"
 categories: []
 tags: ["Anti-aging","Functional medicine","Hormone replacement","Menopause"]
 relatedService: "/menopause/"
@@ -133,7 +133,7 @@ Estrogen is part of the metabolic picture. So are muscle, sleep, food, movement,
 
 Estrogen therapy is not a weight-loss treatment. A change in weight does not, by itself, prove that you need estrogen.
 
-At our [Springfield, Missouri weight loss clinic](/weight-loss/), we consider those connections as part of an individual plan.
+At our [Springfield, Missouri weight loss clinic](/weight-loss-in-springfield/), we consider those connections as part of an individual plan.
 
 My [blog about hormone therapy and whole-person health](/hormone-therapy-its-time-to-rethink-what-youve-been-told/) continues that conversation.
 

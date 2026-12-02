@@ -26,9 +26,9 @@ export async function loadImage(src: string | undefined): Promise<ImageMetadata 
 }
 
 const SERVICE_LABELS: Record<string, string> = {
-  '/weight-loss/': 'Weight Loss',
-  '/semaglutide/': 'Semaglutide',
-  '/botox/': 'Botox',
+  '/weight-loss-in-springfield/': 'Weight Loss',
+  '/semaglutide-in-springfield-mo/': 'Semaglutide',
+  '/botox-in-springfield-mo/': 'Botox',
   '/aesthetics/': 'Aesthetics',
   '/cryolipolysis/': 'Cryolipolysis',
   '/menopause/': 'Menopause',

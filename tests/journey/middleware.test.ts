@@ -11,7 +11,7 @@ import middleware, {
   config,
 } from '../../middleware';
 
-const PAGE = 'https://anewyouwoman.com/weight-loss/';
+const PAGE = 'https://anewyouwoman.com/weight-loss-in-springfield/';
 const BROWSER =
   'Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36';
 const ID_PATTERN = /^[A-Za-z0-9][A-Za-z0-9._:-]{7,127}$/;

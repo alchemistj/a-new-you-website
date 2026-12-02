@@ -69,12 +69,12 @@ export const page: PageCopy = {
           href: '/menopause/',
           image: {
             src: 'pages/home/card-menopause.jpg',
-            alt: 'A gray-haired provider in black scrubs talks with a blonde patient in a treatment room',
+            alt: 'Lucinda "Cindy" Sparks, founder of A New You Women\'s Clinic, talks with a patient in a treatment room',
           },
         },
         {
           title: 'Weight Loss',
-          href: '/weight-loss/',
+          href: '/weight-loss-in-springfield/',
           image: {
             src: 'pages/home/card-weight-loss.jpg',
             alt: 'A woman in a black racerback top and patterned tank stands with her back to the camera in front of a body scanner',

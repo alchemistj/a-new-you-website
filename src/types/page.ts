@@ -8,6 +8,8 @@ export interface ImageRef {
   src: string;
   /** Describes what is actually in the photo. */
   alt: string;
+  /** A tall (portrait) photo, such as a headshot: shown in a 4:5 frame on phones so the face isn't cropped. */
+  tall?: boolean;
 }
 
 export interface Cta {
@@ -50,7 +52,7 @@ export type Template = 'home' | 'service' | 'company' | 'contact' | 'faq' | 'rev
 export interface PageCopy {
   /** File name without extension, e.g. "botox". */
   slug: string;
-  /** New canonical path with trailing slash, e.g. "/botox/". */
+  /** New canonical path with trailing slash, e.g. "/botox-in-springfield-mo/". */
   route: string;
   template: Template;
   /** false = page is drafted but not published, linked or in the sitemap. */
