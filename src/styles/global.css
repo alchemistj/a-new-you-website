@@ -292,6 +292,8 @@ a:hover { color: var(--color-primary-deep); }
 .split { display: grid; gap: 24px; }
 .split-media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 6px; background: var(--color-primary-tint); }
 .split-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+.split-media.media-tall { aspect-ratio: 4 / 5; max-width: 420px; }
+.split-media.media-tall img { object-position: center 20%; }
 @media (min-width: 768px) {
   .split { grid-template-columns: 1fr; gap: 40px; align-items: stretch; }
   .split.has-media { grid-template-columns: minmax(0, 57fr) minmax(0, 43fr); }

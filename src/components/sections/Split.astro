@@ -18,7 +18,7 @@ const { image, side = 'right' } = Astro.props;
       <div class="split-text">
         <slot />
       </div>
-      <div class="split-media">
+      <div class:list={['split-media', image.tall && 'media-tall']}>
         <MediaImage image={image} />
       </div>
     </div>

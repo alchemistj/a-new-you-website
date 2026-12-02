@@ -8,6 +8,8 @@ export interface ImageRef {
   src: string;
   /** Describes what is actually in the photo. */
   alt: string;
+  /** A tall (portrait) photo, such as a headshot: shown in a 4:5 frame on phones so the face isn't cropped. */
+  tall?: boolean;
 }
 
 export interface Cta {

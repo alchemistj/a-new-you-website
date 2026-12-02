@@ -32,6 +32,7 @@ export const page: PageCopy = {
       ],
       image: {
         src: 'pages/about/lucinda-sparks.jpg',
+        tall: true,
         alt: 'Lucinda "Cindy" Sparks, MSN, CNM, APRN, founder of A New You Women\'s Clinic',
       },
     },
